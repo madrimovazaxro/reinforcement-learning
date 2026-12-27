@@ -62,10 +62,6 @@ and hands-on practice.
   `Advanced_Hyperparameters_Tuning_Assignment.ipynb`   Practical assignment notebook for
                                                        applying the tuning workflow and
                                                        documenting the analysis.
-
-  `Advanced_Hyperparameter_Tuning_Assignment_2.pdf`    Additional assignment brief using a
-                                                       different dataset (if included in
-                                                       this folder).
   ----------------------------------------------------------------------------------------
 
 File names may vary slightly as the materials evolve.
